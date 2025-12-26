@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CarClass/CarApp.csproj" Id="fd5f5c4c-57ac-4921-ab82-8dc67fa90fd3" />
+  <Project Path="ZooApp/ZooApp.csproj" />
+</Solution>

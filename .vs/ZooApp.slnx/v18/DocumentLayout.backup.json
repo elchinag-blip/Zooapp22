@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarClass.csproj|c:\\users\\elchinag\\desktop\\vscode\\methods\\classpractice\\zooapp\\carclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarClass.csproj|solutionrelative:carclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarApp.csproj|c:\\users\\elchinag\\desktop\\vscode\\methods\\classpractice\\zooapp\\carclass\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarApp.csproj|solutionrelative:carclass\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarApp.csproj|c:\\users\\elchinag\\desktop\\vscode\\methods\\classpractice\\zooapp\\carclass\\models\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarApp.csproj|solutionrelative:carclass\\models\\truck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarApp.csproj|c:\\users\\elchinag\\desktop\\vscode\\methods\\classpractice\\zooapp\\carclass\\models\\suv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarApp.csproj|solutionrelative:carclass\\models\\suv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarApp.csproj|c:\\users\\elchinag\\desktop\\vscode\\methods\\classpractice\\zooapp\\carclass\\models\\sedan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarApp.csproj|solutionrelative:carclass\\models\\sedan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarApp.csproj|c:\\users\\elchinag\\desktop\\vscode\\methods\\classpractice\\zooapp\\carclass\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5F5C4C-57AC-4921-AB82-8DC67FA90FD3}|CarClass\\CarApp.csproj|solutionrelative:carclass\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46D0B90-3D82-B67A-7289-56DEFC78A380}|ZooApp\\ZooApp.csproj|c:\\users\\elchinag\\desktop\\vscode\\methods\\classpractice\\zooapp\\zooapp\\helpers\\extensionmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46D0B90-3D82-B67A-7289-56DEFC78A380}|ZooApp\\ZooApp.csproj|solutionrelative:zooapp\\helpers\\extensionmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CarClass\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Data\\AppDbContext.cs*",
+              "RelativeToolTip": "CarClass\\Data\\AppDbContext.cs*",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAuwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T07:43:17.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Truck.cs",
+              "DocumentMoniker": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Models\\Truck.cs",
+              "RelativeDocumentMoniker": "CarClass\\Models\\Truck.cs",
+              "ToolTip": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Models\\Truck.cs",
+              "RelativeToolTip": "CarClass\\Models\\Truck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T07:15:34.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Suv.cs",
+              "DocumentMoniker": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Models\\Suv.cs",
+              "RelativeDocumentMoniker": "CarClass\\Models\\Suv.cs",
+              "ToolTip": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Models\\Suv.cs",
+              "RelativeToolTip": "CarClass\\Models\\Suv.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T07:03:50.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Sedan.cs",
+              "DocumentMoniker": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Models\\Sedan.cs",
+              "RelativeDocumentMoniker": "CarClass\\Models\\Sedan.cs",
+              "ToolTip": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Models\\Sedan.cs",
+              "RelativeToolTip": "CarClass\\Models\\Sedan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T06:59:34.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "CarClass\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Models\\Car.cs",
+              "RelativeToolTip": "CarClass\\Models\\Car.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T06:37:07.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Program.cs",
+              "RelativeDocumentMoniker": "CarClass\\Program.cs",
+              "ToolTip": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\CarClass\\Program.cs*",
+              "RelativeToolTip": "CarClass\\Program.cs*",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T06:35:56.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExtensionMessage.cs",
+              "DocumentMoniker": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\ZooApp\\Helpers\\ExtensionMessage.cs",
+              "RelativeDocumentMoniker": "ZooApp\\Helpers\\ExtensionMessage.cs",
+              "ToolTip": "C:\\Users\\elchinag\\Desktop\\VsCode\\Methods\\ClassPractice\\ZooApp\\ZooApp\\Helpers\\ExtensionMessage.cs",
+              "RelativeToolTip": "ZooApp\\Helpers\\ExtensionMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T05:22:05.721Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

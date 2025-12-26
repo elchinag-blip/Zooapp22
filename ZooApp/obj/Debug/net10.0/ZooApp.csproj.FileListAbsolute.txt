@@ -1,0 +1,15 @@
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\obj\Debug\net10.0\ZooApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\obj\Debug\net10.0\ZooApp.AssemblyInfoInputs.cache
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\obj\Debug\net10.0\ZooApp.AssemblyInfo.cs
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\obj\Debug\net10.0\ZooApp.csproj.CoreCompileInputs.cache
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\obj\Debug\net10.0\ZooApp.sourcelink.json
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\bin\Debug\net10.0\ZooApp.exe
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\bin\Debug\net10.0\ZooApp.deps.json
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\bin\Debug\net10.0\ZooApp.runtimeconfig.json
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\bin\Debug\net10.0\ZooApp.dll
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\bin\Debug\net10.0\ZooApp.pdb
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\obj\Debug\net10.0\ZooApp.dll
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\obj\Debug\net10.0\refint\ZooApp.dll
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\obj\Debug\net10.0\ZooApp.pdb
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\obj\Debug\net10.0\ZooApp.genruntimeconfig.cache
+C:\Users\elchinag\Desktop\VsCode\Methods\ClassPractice\ZooApp\ZooApp\obj\Debug\net10.0\ref\ZooApp.dll
